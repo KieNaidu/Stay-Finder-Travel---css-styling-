@@ -1,0 +1,54 @@
+/* CSS Box */
+.box{ 
+  width: 1450px;
+  height:30px;
+  max-width: 1200px;
+  border:3px solid brown;
+  margin: 5px;
+  padding:10px;
+
+  display:inline-block;
+  position: static;
+}
+
+img{
+  margin:10px;
+  clear:both;
+}
+
+.box2{ 
+  width: 1450px;
+  height:100px;
+  max-width: 1200px;
+  border:3px solid darkblue;
+  border-style: dotted;
+  border-radius:10%;
+  margin: 5px;
+  padding:10px;
+  display:inline-block;
+  position: static;
+}
+
+
+.list {
+  list-style: square;
+}
+
+/* Heading Styles */
+.text-h1{
+  color: #5F9EA0;
+  font-size: 45px;
+  text-align:center;
+  text-decoration: underline;
+  text-transform: uppercase;
+  line-height: 20px;
+  letter-spacing: 2px;
+  word-spacing: 4px;
+}
+
+body {
+  background-color: lightblue;
+}
+
+
+
